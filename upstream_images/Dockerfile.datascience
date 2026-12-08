@@ -1,0 +1,12 @@
+ARG BASE_IMAGE=quay.io/jupyter/datascience-notebook
+ARG HUB_VERSION=4.0.2
+
+FROM $BASE_IMAGE:x86_64-2025-12-10
+ARG HUB_VERSION
+
+RUN mamba install --yes \
+    'jupyterhub-singleuser=='"${HUB_VERSION}" \
+    'jupyterview' && \
+    mamba clean --all -f -y && \
+    fix-permissions "${CONDA_DIR}" && \
+    fix-permissions "/home/${NB_USER}"

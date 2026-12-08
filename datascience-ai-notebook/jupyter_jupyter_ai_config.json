@@ -1,0 +1,24 @@
+{
+    "AiExtension": {
+        "blocked_providers": ["ollama", "gpt4all"],
+        "default_max_chat_history": 4,
+        "default_language_model": "openai-chat:qwen3.8-27b",
+        "default_completions_model": "openai:qwen3.8-27b",
+        "default_embeddings_model": "openai-custom:qwen3-embedding-4b",
+        "model_parameters": {
+            "openai-chat:qwen3.8-27b": {
+                "base_url": "http://ai-proxy/v1"
+            },
+            "openai:qwen3.8-27b": {
+                "base_url": "http://ai-proxy/v1"
+            },
+            "openai-custom:qwen3-embedding-4b": {
+                "base_url": "http://ai-proxy/v1"
+            }
+        },
+        "default_api_keys": {
+            "OPENAI_API_KEY": "AstupidDummyKey"
+        },
+       "help_message_template" : "Hi there! I'm {persona_name}, your programming assistant.\nYou can ask me a question using the text box below. You can also use these commands:\n{slash_commands_list}\n\nYou can use the following commands to add context to your questions:\n{context_commands_list}\n\nJupyter AI includes [magic commands](https://jupyter-ai.readthedocs.io/en/v2/users/#the-ai-and-ai-magic-commands) that you can use in your notebooks.\nFor more information, see the [documentation](https://jupyter-ai.readthedocs.io/en/v2/users/index.html).\n\nAs default LLM, `qwen3.8-27b` provided by [GWDG](https://docs.hpc.gwdg.de/services/ai-services/saia/index.html) has been configured.\n"
+    }
+}

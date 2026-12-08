@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=ParaView
+Comment=Visualization Engine
+Exec=/opt/bin/paraview
+Icon=/opt/share/icons/hicolor/32x32/apps/paraview.png
+Path=
+Terminal=false
+StartupNotify=false

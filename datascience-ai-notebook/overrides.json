@@ -1,0 +1,13 @@
+{
+  "@jupyterlab/apputils-extension:notification": {
+    "fetchNews": "false",
+    "checkForUpdates": false
+  },
+  "@jupyterlab/completer-extension:inline-completer": {
+    "providers": {
+      "@jupyterlab/jupyter-ai": {
+        "enabled": true
+      }
+    }
+  }
+}

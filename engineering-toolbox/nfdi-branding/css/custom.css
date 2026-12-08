@@ -1,0 +1,14 @@
+/* Modify cpp-kernel appearance on launcher */
+div[title="C++ 03"], div[title="C++ 11"], div[title="C++ 14"], div[title="C++ 17"], div[title="C++ 20"], div[title="C++ 98"] { display: none; }
+
+div[title="C++ 23"] p::after {
+    content: " (default) and more";
+}
+
+div[title^="Desktop"] p::before {
+    content: "ParaView (Remote ";
+}
+
+div[title^="Desktop"] p::after {
+    content: ")";
+}
